@@ -61,6 +61,8 @@
 > Carlos
 
 ***
+* Artworks
+> MICA Team
 
 * Technical support
 > GEEKiDoS
@@ -75,4 +77,5 @@
 * Producer
 > Loyalists
 ***
+- MICA Team - Girl's Frontline
 - Treyarch - Call of Duty Black Ops - Mod Tools (BETA)

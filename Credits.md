@@ -18,17 +18,29 @@
 
 > eLLine
 
+* **[AK-12](https://www.pixiv.net/artworks/87422958)**
+> RewkaTH
+
+* **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
+> Anon03361462
+
+* **[Machilan the Commander](https://www.pixiv.net/artworks/89222151)**
+> gvP
+
 * **[9A-91](https://www.pixiv.net/artworks/90363043)**
 > keiyuu
 
 * **[AK-74M](https://www.pixiv.net/artworks/92935450)**
 > Various voice
 
-* **[P90](https://www.pixiv.net/artworks/80309864)**
+* **[Howa Type 89](https://www.pixiv.net/artworks/78973688)**
+> Kirbro
+
+* **[Nyto](https://www.pixiv.net/artworks/80470484)**
 > 阡陌菌
 
-* **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
-> Anon03361462
+* **[P90](https://www.pixiv.net/artworks/80309864)**
+> 阡陌菌
 
 * **[RFB](https://www.pixiv.net/artworks/81661321)**
 > NxhardcorE

@@ -1,3 +1,4 @@
+**DISCLAIMER: The mod is provided as-is and the contributors are not liable for any damage resulting from it. USE THE MOD AT YOUR OWN RISK.**
 ***
 
 1. Prepare a copy of Call of Duty: Black Ops. Steam version is tested and recommended.
@@ -14,5 +15,3 @@
 
 Alternatively you can launch the game with BO_Mods.bat and load the mod in game by manual.
 > ![](https://github.com/Loyalists/gflbo1/blob/main/wiki/gallery/title_screen.jpg)
-
-### **DISCLAIMER: The mod is provided as-is and the contributors are not liable for any damage resulting from it. USE THE MOD AT YOUR OWN RISK.**

@@ -1,1 +1,57 @@
-TODO
+**Following links may contain NSFW contents, use them at your own risk.**
+***
+
+* **[HK416](https://www.pixiv.net/artworks/91766904)**
+> Aerk
+
+* **[UMP9](https://www.pixiv.net/artworks/90953921)**
+> Aerk
+
+* **[UMP45](https://twitter.com/fuku_1028_)**
+> FUKU
+
+* **[UMP40](https://www.pixiv.net/artworks/90873550)**
+> sdcd666
+
+* **[M16A1](https://www.patreon.com/posts/girls-frontline-38358965)**
+> uck_eck_uck 
+
+> eLLine
+
+* **[P90](https://www.pixiv.net/artworks/80309864)**
+> 阡陌菌
+
+* **[PPSh-41](https://www.pixiv.net/artworks/90206045)**
+> Anon03361462
+
+* **[RFB](https://www.pixiv.net/artworks/81661321)**
+> NxhardcorE
+
+* **[Type-97](https://www.pixiv.net/artworks/74266986)**
+> Carlos
+
+* **[Springfield](https://www.pixiv.net/artworks/74490805)**
+> Carlos
+
+* **[Suomi](https://www.pixiv.net/artworks/74266752)**
+> Carlos
+
+* **[AK-74M](https://www.pixiv.net/artworks/92935450)**
+> Various voice
+
+***
+
+* Technical support
+> GEEKiDoS
+
+> k7Ysh5A_4.1.
+
+* In-game video editing
+> Johnny
+
+> 榎木纱织
+
+* Producer
+> Loyalists
+***
+- Treyarch - Call of Duty Black Ops - Mod Tools (BETA)

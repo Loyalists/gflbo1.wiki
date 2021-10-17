@@ -18,6 +18,12 @@
 
 > eLLine
 
+* **[9A-91](https://www.pixiv.net/artworks/90363043)**
+> keiyuu
+
+* **[AK-74M](https://www.pixiv.net/artworks/92935450)**
+> Various voice
+
 * **[P90](https://www.pixiv.net/artworks/80309864)**
 > 阡陌菌
 
@@ -35,9 +41,6 @@
 
 * **[Suomi](https://www.pixiv.net/artworks/74266752)**
 > Carlos
-
-* **[AK-74M](https://www.pixiv.net/artworks/92935450)**
-> Various voice
 
 ***
 

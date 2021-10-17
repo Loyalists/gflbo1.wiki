@@ -1,7 +1,9 @@
 ### **DISCLAIMER: The mod is provided as-is and the contributors are not liable for any damage resulting from it. USE THE MOD AT YOUR OWN RISK.**
 
 ***
-1. Download and install [https://github.com/Nukem9/LinkerMod/releases](Game_Mod).
+1. Download and install [Game_Mod](https://github.com/Nukem9/LinkerMod/releases).
+
+[Installing Game_Mod](https://wiki.modme.co/wiki/black_ops_1/Installing-Game_Mod.html)
 
 2. Download the latest release in https://github.com/Loyalists/gflbo1/releases.
 
@@ -11,5 +13,3 @@
 
 Alternatively you can launch the game with BO_Mods.bat and load the mod in game by manual.
 > ![](https://github.com/Loyalists/gflbo1/blob/main/wiki/gallery/title_screen.jpg)
-
-[https://wiki.modme.co/wiki/black_ops_1/Installing-Game_Mod.html](Installing Game_Mod)

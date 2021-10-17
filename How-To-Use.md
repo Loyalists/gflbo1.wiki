@@ -3,8 +3,6 @@
 ***
 1. Download and install [https://github.com/Nukem9/LinkerMod/releases](Game_Mod).
 
-[https://wiki.modme.co/wiki/black_ops_1/Installing-Game_Mod.html](Installing Game_Mod)
-
 2. Download the latest release in https://github.com/Loyalists/gflbo1/releases.
 
 3. Copy all files contained in the zip archive you've just downloaded to the folder of BO1, where BlackOps.exe is located.
@@ -13,3 +11,5 @@
 
 Alternatively you can launch the game with BO_Mods.bat and load the mod in game by manual.
 > ![](https://github.com/Loyalists/gflbo1/blob/main/wiki/gallery/title_screen.jpg)
+
+[https://wiki.modme.co/wiki/black_ops_1/Installing-Game_Mod.html](Installing Game_Mod)

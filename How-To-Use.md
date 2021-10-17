@@ -7,5 +7,6 @@
 2. Copy all files contained in the zip archive you've just downloaded to the folder of BO1, where BlackOps.exe is located.
 
 3. Launch the game with BO_Mods_gfl.bat and have fun!
+
 Alternatively you can launch the game with BO_Mods.bat and load the mod in game by manual.
 > ![](https://github.com/Loyalists/gflbo1/blob/main/wiki/gallery/title_screen.jpg)

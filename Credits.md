@@ -36,6 +36,9 @@
 * **[Howa Type 89](https://www.pixiv.net/artworks/78973688)**
 > Kirbro
 
+* **[Saiga-12](https://www.pixiv.net/artworks/81321649)**
+> 阡陌菌
+
 * **[Nyto](https://www.pixiv.net/artworks/80470484)**
 > 阡陌菌
 
@@ -44,6 +47,9 @@
 
 * **[RFB](https://www.pixiv.net/artworks/81661321)**
 > NxhardcorE
+
+* **[RPK-16](https://www.pixiv.net/artworks/79548762)**
+> Carlos
 
 * **[Type-97](https://www.pixiv.net/artworks/74266986)**
 > Carlos

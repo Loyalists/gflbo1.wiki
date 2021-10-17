@@ -9,3 +9,8 @@
 * FOV might be messed up after scripted events (cutscenes, etc).
 
 > Try using "/cg_fov (number)" in developer console to revert it to normal or desired value.
+
+2. Due to unknown reasons, NPCs with modded GFL models will sometimes not fire at the enemies. This could cause certain levels, e.g. the RTS part in "WMD" being stucked.
+> Tell your echelon to move forward for a bit and then let them attack the targets again, back and forth, until all enemies are eliminated.
+
+> Or just type "/map wmd" to skip this part.

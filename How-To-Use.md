@@ -1,6 +1,6 @@
+***
 ### **DISCLAIMER: The mod is provided as-is and the contributors are not liable for any damage resulting from it. USE THE MOD AT YOUR OWN RISK.**
 
-***
 1. Prepare a copy of Call of Duty: Black Ops. Steam version is tested and recommended.
 
 2. Download and install [Game_Mod](https://github.com/Nukem9/LinkerMod/releases).

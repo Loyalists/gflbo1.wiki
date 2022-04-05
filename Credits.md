@@ -77,5 +77,15 @@
 * Producer
 > Loyalists
 ***
+**Special Thanks**
 - MICA Team - Girl's Frontline
 - Treyarch - Call of Duty Black Ops - Mod Tools (BETA)
+
+***
+**Custom cutscenes and subtitles**
+- Girls' Frontline: Custom Stories - Chibi animator & in-game footage provider
+- Amy Tsurimi - Lead Story writer & Designer support
+- KuletXCore - Lead Coordinator & Additional cinematics editor
+- Rei90 - Lead cinematics creator
+- Commander in Sauce - Lead 2D Cinematic creator 
+- Loyalists - Lead creator, Additional script engineering & Build Manager

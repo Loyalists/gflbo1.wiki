@@ -13,7 +13,6 @@
 
 5. Launch the game with BO_Mods_gfl.bat and have fun!
 
-Alternatively you can launch the game with BO_Mods.bat and load the mod in game by manual.
+Alternatively, launch the game with BO_Mods.bat and load the mod in game by manual.
 
-6. Additionally, Enable ambient occlusion in NVIDIA Control Panel for better experience!
 > ![](https://github.com/Loyalists/gflbo1/blob/main/wiki/gallery/title_screen.jpg)

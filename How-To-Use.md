@@ -7,7 +7,7 @@
 
 [Installing Game_Mod](https://wiki.modme.co/wiki/black_ops_1/Installing-Game_Mod.html)
 
-3. Download the latest release in https://github.com/Loyalists/gflbo1/releases/tag/release.
+3. Download the latest release in https://github.com/Loyalists/gflbo1/releases/tag/release_2.0.
 
 4. Copy all files contained in the zip archive you've just downloaded to the folder of BO1, where BlackOps.exe is located.
 
